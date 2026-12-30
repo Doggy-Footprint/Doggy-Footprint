@@ -3,7 +3,7 @@
 **AI Agent Engineer** · Aiming for measurable agent system
 
 🌐 [portfolio](https://doggy-portfolio.vercel.app/)
-📄 [이력서](https://harsh-wavelength-48b.notion.site/Kim-Hwansu-2df2e74ce621809eb6fad67a45fb103f)
+📄 [Resume](https://harsh-wavelength-48b.notion.site/Kim-Hwansu-2df2e74ce621809eb6fad67a45fb103f)
 ✉️ khs1903b@gmail.com
 
 ## What I've done
