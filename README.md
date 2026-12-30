@@ -22,3 +22,4 @@
 - Long Horizon Task
 - Design patterns for AI agents
 - Evaluation of agentic tasks & AI agent traces
+- Verification System with AI agent - test & QA
