@@ -4,6 +4,7 @@
 
 🌐 [portfolio](https://doggy-portfolio.vercel.app/)
 📄 [Resume](https://harsh-wavelength-48b.notion.site/Kim-Hwansu-2df2e74ce621809eb6fad67a45fb103f)
+[linkedin](https://www.linkedin.com/in/hwansu-kim-b18079326?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 ✉️ khs1903b@gmail.com
 
 ## What I've done
